@@ -1,5 +1,3 @@
-**Sprint 0** — lock the foundation (before any feature code)
-
 **Step 0** — Database first
 Start Apache and MySQL in the XAMPP Control Panel. In phpMyAdmin, import jilltek_db.sql, then jilltek_db_seed_500.sql. Verify with these queries: 31 tables, 10 views, 13 users before the seed and 513 after it. If this isn't done, every Laravel step after it will fail with a table-not-found error, so don't skip it.
 
